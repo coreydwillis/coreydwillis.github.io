@@ -11,19 +11,19 @@ Projects that keep older PC games running on modern systems. None of them includ
 
 <div class="card-grid">
   <a class="card" href="https://github.com/coreydwillis/DCotE-Launcher">
-    <h3>Launcher</h3>
+    <h3>Dark Corners of the Earth Launcher</h3>
     <p>Settings, fixes, mod packs, controller support, and online multiplayer for Windows, macOS, and Linux.</p>
   </a>
   <a class="card" href="https://coreydwillis.github.io/DCotE-Recomp/">
-    <h3>Recomp</h3>
+    <h3>DCoTE Recomp</h3>
     <p>The game running natively on macOS and Linux. A fork of Alyx-ML's recompilation.</p>
   </a>
   <a class="card" href="https://coreydwillis.github.io/DCoTE-mods/">
-    <h3>3D Mod Studio</h3>
+    <h3>DCoTE Mod Studio</h3>
     <p>Level, script, texture, sound, and text editing, plus shareable mod packs.</p>
   </a>
   <a class="card" href="https://github.com/coreydwillis/psynet-server">
-    <h3>PsyNet server</h3>
+    <h3>PsyNet Server</h3>
     <p>The room list, relay, and STUN server behind online play.</p>
   </a>
 </div>
@@ -33,21 +33,18 @@ Running it on Linux or Steam Deck: [setup guide]({{ site.linux_site }}/games/dar
 ## Psychonauts <span class="status live">Available</span>
 
 <div class="card-grid">
-  <a class="card" href="https://coreydwillis.github.io/psychonauts-launcher/">
-    <h3>Launcher</h3>
-    <p>Fix the zoomed screen, pick any resolution, and use modern controller layouts.</p>
-  </a>
-  <a class="card" href="https://coreydwillis.github.io/psycoopdx/">
-    <h3>psycoopdx</h3>
-    <p>Online co-op with crossplay between Windows, macOS, and Linux.</p>
+  <a class="card" href="https://coreydwillis.github.io/brain-tumbler/">
+    <div class="card-head">
+      <img class="card-icon" src="{{ '/assets/img/brain-tumbler.svg' | relative_url }}" alt="">
+      <h3>Brain Tumbler</h3>
+    </div>
+    <p>Launcher and online multiplayer for the original Psychonauts (2005) on Windows, macOS, Linux, and Steam Deck.</p>
   </a>
   <a class="card" href="https://github.com/coreydwillis/psychonauts-decomp">
-    <h3>Decompilation</h3>
-    <p>My fork of DrDecki's decompilation project, used for fixes and research.</p>
+    <h3>psychonauts-decomp</h3>
+    <p>My fork of DrDecki's Psychonauts decompilation project.</p>
   </a>
 </div>
-
-Running it on Linux or Steam Deck: [setup guide]({{ site.linux_site }}/games/psychonauts.html).
 
 ## Planned {#planned}
 

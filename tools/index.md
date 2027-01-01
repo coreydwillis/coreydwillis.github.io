@@ -18,7 +18,7 @@ Other tools I have built that are useful on their own.
   <a class="card" href="https://coreydwillis.github.io/resolve-aac-linux/">
     <div class="card-head">
       <img class="card-icon" src="{{ '/assets/img/resolve-aac.svg' | relative_url }}" alt="">
-      <h3>Resolve AAC for Linux</h3>
+      <h3>resolve-aac-linux</h3>
     </div>
     <p>Install and reapply AAC playback and MP4 export for DaVinci Resolve Studio on Bazzite and Linux.</p>
   </a>
@@ -35,7 +35,7 @@ Other tools I have built that are useful on their own.
     <p>Shift SRT subtitle timing forward, backward, or to a new start point.</p>
   </a>
   <a class="card" href="https://github.com/coreydwillis/launchsync-cw-lists">
-    <h3>LaunchSync lists</h3>
+    <h3>launchsync-cw-lists</h3>
     <p>Curated sync lists for LaunchSync on MiSTer FPGA.</p>
   </a>
 </div>

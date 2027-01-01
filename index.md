@@ -26,17 +26,17 @@ description: Game preservation projects, tools, and Linux guides by Corey Willis
     </div>
     <p>Fixes, mod packs, and online multiplayer for Call of Cthulhu: Dark Corners of the Earth on Windows, macOS, and Linux.</p>
   </a>
-  <a class="card" href="https://coreydwillis.github.io/psycoopdx/">
+  <a class="card" href="https://coreydwillis.github.io/brain-tumbler/">
     <div class="card-head">
-      <img class="card-icon" src="{{ '/assets/img/psycoopdx.svg' | relative_url }}" alt="">
-      <h3>psycoopdx</h3>
+      <img class="card-icon" src="{{ '/assets/img/brain-tumbler.svg' | relative_url }}" alt="">
+      <h3>Brain Tumbler</h3>
     </div>
-    <p>Online co-op for Psychonauts with shared progress, 100 characters, and party modes.</p>
+    <p>Launcher and online multiplayer for the original Psychonauts on Windows, macOS, Linux, and Steam Deck.</p>
   </a>
   <a class="card" href="https://coreydwillis.github.io/DCoTE-mods/">
     <div class="card-head">
       <img class="card-icon" src="{{ '/assets/img/dcote-mods.svg' | relative_url }}" alt="">
-      <h3>3D Mod Studio</h3>
+      <h3>DCoTE Mod Studio</h3>
     </div>
     <p>Edit levels, scripts, textures, and sounds for Dark Corners of the Earth, and share mod packs.</p>
   </a>
@@ -51,7 +51,13 @@ description: Game preservation projects, tools, and Linux guides by Corey Willis
 
 ## Coming next
 
-Launchers and possibly decompilation projects for **Bloodline**, and an evaluation of the existing tools for **The Lord of the Rings: The Battle for Middle-earth 1 and 2**. See [the full list]({{ '/preservation/#planned' | relative_url }}).
+| Game | Status | Plan |
+|------|--------|------|
+| Bloodline | <span class="status wip">Planned</span> | A launcher with fixes and options, and possibly decompilation work. |
+| The Lord of the Rings: The Battle for Middle-earth | <span class="status wip">Evaluating</span> | Testing existing tools, then linking to the best or building a launcher. |
+| The Lord of the Rings: The Battle for Middle-earth II | <span class="status wip">Evaluating</span> | Same approach as the first game. |
+
+More on the [Game Preservation page]({{ '/preservation/#planned' | relative_url }}).
 
 ## Follow along
 
