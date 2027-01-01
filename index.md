@@ -61,4 +61,4 @@ More on the [Game Preservation page]({{ '/preservation/#planned' | relative_url 
 
 ## Follow along
 
-Get new releases and project news by [RSS]({{ '/feed.xml' | relative_url }}), or see [how to follow on GitHub]({{ '/updates/' | relative_url }}).
+Subscribe to [site news]({{ '/feed.xml' | relative_url }}), or pick a release feed for the projects you use on the [Updates page]({{ '/updates/' | relative_url }}).
