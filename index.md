@@ -1,18 +1,19 @@
 ---
 title: Home
-description: Game preservation projects, tools, and Linux guides by Corey Willis.
+description: A portfolio of useful tools and game preservation projects for the creative, gaming, and Linux community.
 ---
 
 <div class="hero">
-  <span class="hero-badge">Game preservation / Tools / Linux</span>
+  <span class="hero-badge">Creative / Gaming / Linux</span>
   <h1>Corey Willis</h1>
   <p class="hero-lead">
-    I keep older PC games playable on modern Windows, macOS, and Linux with launchers, fixes, mod tools, and online multiplayer. I also write down what works for running games and apps on Linux.
+    A portfolio of useful tools and game preservation projects I have created for the creative, gaming, and Linux community. For articles and everyday notes, visit my <a href="{{ site.personal_site }}" target="_blank" rel="noopener">personal blog at coreywillis.com</a>.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/preservation/' | relative_url }}">Game Preservation</a>
     <a class="btn btn-secondary" href="{{ '/tools/' | relative_url }}">Tools</a>
-    <a class="btn btn-secondary" href="{{ '/linux/' | relative_url }}">Linux</a>
+    <a class="btn btn-secondary" href="{{ '/updates/' | relative_url }}">Updates</a>
+    <a class="btn btn-secondary" href="{{ site.personal_site }}" target="_blank" rel="noopener">Personal Blog</a>
   </div>
 </div>
 
@@ -25,6 +26,7 @@ description: Game preservation projects, tools, and Linux guides by Corey Willis
       <h3>Dark Corners of the Earth Launcher</h3>
     </div>
     <p>Fixes, mod packs, and online multiplayer for Call of Cthulhu: Dark Corners of the Earth on Windows, macOS, and Linux.</p>
+    <span class="card-dest">GitHub &rarr;</span>
   </a>
   <a class="card" href="https://coreydwillis.github.io/brain-tumbler/">
     <div class="card-head">
@@ -32,6 +34,7 @@ description: Game preservation projects, tools, and Linux guides by Corey Willis
       <h3>Brain Tumbler</h3>
     </div>
     <p>Launcher and online multiplayer for the original Psychonauts on Windows, macOS, Linux, and Steam Deck.</p>
+    <span class="card-dest">Website &rarr;</span>
   </a>
   <a class="card" href="https://coreydwillis.github.io/DCoTE-mods/">
     <div class="card-head">
@@ -39,6 +42,7 @@ description: Game preservation projects, tools, and Linux guides by Corey Willis
       <h3>DCoTE Mod Studio</h3>
     </div>
     <p>Edit levels, scripts, textures, and sounds for Dark Corners of the Earth, and share mod packs.</p>
+    <span class="card-dest">Website &rarr;</span>
   </a>
   <a class="card" href="https://coreydwillis.github.io/nebula-gog/">
     <div class="card-head">
@@ -46,6 +50,7 @@ description: Game preservation projects, tools, and Linux guides by Corey Willis
       <h3>Nebula</h3>
     </div>
     <p>A GOG library app for Linux and Steam Deck.</p>
+    <span class="card-dest">Website &rarr;</span>
   </a>
 </div>
 
@@ -53,12 +58,11 @@ description: Game preservation projects, tools, and Linux guides by Corey Willis
 
 | Game | Status | Plan |
 |------|--------|------|
-| Bloodline | <span class="status wip">Planned</span> | A launcher with fixes and options, and possibly decompilation work. |
-| The Lord of the Rings: The Battle for Middle-earth | <span class="status wip">Evaluating</span> | Testing existing tools, then linking to the best or building a launcher. |
-| The Lord of the Rings: The Battle for Middle-earth II | <span class="status wip">Evaluating</span> | Same approach as the first game. |
+{% for item in site.data.planned %}| {% if item.url %}[{{ item.game }}]({{ item.url }}){% else %}{{ item.game }}{% endif %} | <span class="status wip">{{ item.status }}</span> | {{ item.short_plan }} |
+{% endfor %}
 
 More on the [Game Preservation page]({{ '/preservation/#planned' | relative_url }}).
 
 ## Follow along
 
-Subscribe to [site news]({{ '/feed.xml' | relative_url }}), or pick a release feed for the projects you use on the [Updates page]({{ '/updates/' | relative_url }}).
+Subscribe to [site news]({{ '/feed.xml' | relative_url }}), pick a release feed for the projects you use on the [Updates page]({{ '/updates/' | relative_url }}), or read my personal blog at [coreywillis.com]({{ site.personal_site }}).
