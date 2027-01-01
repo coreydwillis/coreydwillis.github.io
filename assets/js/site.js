@@ -3,7 +3,8 @@
   var sidebar = document.getElementById('sidebar') || document.getElementById('topNav');
   if (menuBtn && sidebar) {
     menuBtn.addEventListener('click', function () {
-      sidebar.classList.toggle('open');
+      var isOpen = sidebar.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
   }
 

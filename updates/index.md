@@ -11,6 +11,7 @@ description: News about new releases and projects, and how to get notified.
 * **Project releases:** each project below has its own release feed.
 * **Planned projects:** open the [site repository](https://github.com/coreydwillis/coreydwillis.github.io), choose **Watch**, then **Custom**, and tick **Issues**. Each planned game has a roadmap issue.
 * **Everything:** [follow me on GitHub](https://github.com/coreydwillis).
+* **Personal blog:** read more posts and notes at [coreywillis.com]({{ site.personal_site }}).
 
 ## Release feeds
 

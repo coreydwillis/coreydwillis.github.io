@@ -1,8 +1,9 @@
 title: Corey Willis
-description: Game preservation projects, tools, and Linux guides.
+description: A portfolio of tools and game preservation projects for the creative, gaming, and Linux community.
 url: "https://coreydwillis.github.io"
 baseurl: ""
 repo_url: "https://github.com/coreydwillis"
+personal_site: "https://coreywillis.com"
 linux_site: "https://coreydwillis.github.io/my-linux-configs"
 
 markdown: kramdown
@@ -18,6 +19,11 @@ defaults:
       path: ""
     values:
       layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 
 exclude:
   - README.md

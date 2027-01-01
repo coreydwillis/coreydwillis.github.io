@@ -1,0 +1,15 @@
+- game: Bloodline
+  url: https://www.pcgamingwiki.com/wiki/Bloodline
+  status: Planned
+  short_plan: A launcher with fixes and options, and possibly decompilation work.
+  plan: My own launcher with fixes and options, and possibly decompilation work depending on what already exists.
+
+- game: "The Lord of the Rings: The Battle for Middle-earth"
+  status: Evaluating
+  short_plan: Testing existing tools, then linking to the best or building a launcher.
+  plan: Some tools already exist. I am testing how well they work, then I will link to the best ones or build my own launcher.
+
+- game: "The Lord of the Rings: The Battle for Middle-earth II"
+  status: Evaluating
+  short_plan: Same approach as the first game.
+  plan: Same approach as the first game.
