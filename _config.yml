@@ -1,0 +1,25 @@
+title: Corey Willis
+description: Game preservation projects, tools, and Linux guides.
+url: "https://coreydwillis.github.io"
+baseurl: ""
+repo_url: "https://github.com/coreydwillis"
+linux_site: "https://coreydwillis.github.io/my-linux-configs"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - LICENSE
+  - .github/
